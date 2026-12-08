@@ -26,13 +26,23 @@ cd /work/folder_of_each_user
 mkdir run_JAK2_analysis_20261104
 ```
 
-### 5. Move to the your new analysis directory:
+### 5. Copy scripts to your analysis directory:
+
+``` bash
+cp *.sh run_JAK2_analysis_20261104
+```
+
+``` bash
+cp *.R run_JAK2_analysis_20261104
+```
+
+### 6. Move to the your new analysis directory:
 
 ``` bash
 cd /work/folder_of_each_user/run_JAK2_analysis_20261104
 ```
 
-### 6. Create a SampleList
+### 7. Create a SampleList
 
 You have to **update** with the right path to your **fastq files**.
 
@@ -40,7 +50,7 @@ You have to **update** with the right path to your **fastq files**.
 ls –la /mnt/new_home/stamatopoulos_research/2025_05_21_ERIC_study/ | awk '{print $9}' | awk -F "_R" '{print $1}' | sort | uniq > SampleList
 ```
 
-### 7. Remove samples that should not be analyzed:
+### 8. Remove samples that should not be analyzed:
 
 ``` bash
 nano SampleList
